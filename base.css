@@ -1,10 +1,4 @@
 @font-face{font-family:Estedad;src:url(f/estedad.woff2);font-weight:100 900}
-@font-face{font-family:Vazir;src:url(f/vazir.woff2);font-weight:100 900}
-@font-face{font-family:Parastoo;src:url(f/parastoo.woff2);font-weight:400}
-@font-face{font-family:Parastoo;src:url(f/parastoo-b.woff2);font-weight:700}
-@font-face{font-family:Mikhak;src:url(f/mikhak-Regular.woff2);font-weight:400}
-@font-face{font-family:Mikhak;src:url(f/mikhak-Bold.woff2);font-weight:700}
-@font-face{font-family:Mikhak;src:url(f/mikhak-Black.woff2);font-weight:900}
 *{box-sizing:border-box;min-width:0;margin:0}
 html{scroll-behavior:smooth}body{overflow-x:clip;color-scheme:light}
 img{display:block;max-width:100%;width:100%;height:100%;object-fit:cover}
@@ -14,11 +8,6 @@ summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:
 .mob{display:none}
 @media(max-width:820px){.desk{display:none!important}.mob{display:block}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-@font-face{font-family:Gulzar;src:url(f/gulzar.woff2)}
-@font-face{font-family:Lalezar;src:url(f/lalezar.woff2)}
 img[src*="/1683"]{object-position:50% 6%}img[src*="/1694"]{object-position:50% 22%}
 footer{align-items:center;flex-wrap:wrap}footer a,.logo{display:inline-flex;align-items:center;min-height:44px}footer div{display:flex;flex-wrap:wrap;gap:0 24px}footer a:hover{text-decoration:underline;text-underline-offset:6px}
-.taq{--sh:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100V38C0 19 34 17 50 0C66 17 100 19 100 38V100Z'/%3E%3C/svg%3E");position:relative;background:var(--g);-webkit-mask:var(--sh) 0 0/100% 100%;mask:var(--sh) 0 0/100% 100%}
-.taq:before,.taq img{position:absolute;-webkit-mask:var(--sh) 0 0/100% 100%;mask:var(--sh) 0 0/100% 100%}
-.taq:before{content:"";inset:3px 2px 0;background:var(--in)}.taq img{inset:18px 11px 0;width:calc(100% - 22px);height:calc(100% - 18px);max-width:none}
 h1,h2{text-wrap:balance}
