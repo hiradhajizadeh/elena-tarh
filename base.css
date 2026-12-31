@@ -21,3 +21,4 @@ footer{align-items:center;flex-wrap:wrap}footer a,.logo{display:inline-flex;alig
 .taq{--sh:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100V38C0 19 34 17 50 0C66 17 100 19 100 38V100Z'/%3E%3C/svg%3E");position:relative;background:var(--g);-webkit-mask:var(--sh) 0 0/100% 100%;mask:var(--sh) 0 0/100% 100%}
 .taq:before,.taq img{position:absolute;-webkit-mask:var(--sh) 0 0/100% 100%;mask:var(--sh) 0 0/100% 100%}
 .taq:before{content:"";inset:3px 2px 0;background:var(--in)}.taq img{inset:18px 11px 0;width:calc(100% - 22px);height:calc(100% - 18px);max-width:none}
+h1,h2{text-wrap:balance}
