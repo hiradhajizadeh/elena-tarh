@@ -18,3 +18,6 @@ summary{list-style:none;cursor:pointer;min-height:44px;display:flex;align-items:
 @font-face{font-family:Lalezar;src:url(f/lalezar.woff2)}
 img[src*="/1683"]{object-position:50% 6%}img[src*="/1694"]{object-position:50% 22%}
 footer{align-items:center;flex-wrap:wrap}footer a,.logo{display:inline-flex;align-items:center;min-height:44px}footer div{display:flex;flex-wrap:wrap;gap:0 24px}footer a:hover{text-decoration:underline;text-underline-offset:6px}
+.taq{--sh:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' preserveAspectRatio='none'%3E%3Cpath d='M0 100V38C0 19 34 17 50 0C66 17 100 19 100 38V100Z'/%3E%3C/svg%3E");position:relative;background:var(--g);-webkit-mask:var(--sh) 0 0/100% 100%;mask:var(--sh) 0 0/100% 100%}
+.taq:before,.taq img{position:absolute;-webkit-mask:var(--sh) 0 0/100% 100%;mask:var(--sh) 0 0/100% 100%}
+.taq:before{content:"";inset:3px 2px 0;background:var(--in)}.taq img{inset:18px 11px 0;width:calc(100% - 22px);height:calc(100% - 18px);max-width:none}
