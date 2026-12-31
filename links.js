@@ -1,0 +1,3 @@
+{const B='https://tashrifatelena.ir/',P=B+'portfolio/',M=[['سیلور',B+'منوی-سیلور/'],['رزگلد',B+'منوی-رز-گلد/'],['گلد',B+'منوی-گلد/'],['سفره',P+'سفره-عقد/'],['گل‌آرایی',P+'گل-آرایی-مراسم/'],['بله‌برون',P+'مراسم-بله-برون/'],['نوش',P+'دمنوش-بار-آبمیوه-طبیعی/'],['فینگرفود',P+'فینگرفود-باربیکیو/'],['باربیکیو',P+'فینگرفود-باربیکیو/'],['پذیرایی',P+'فینگرفود-باربیکیو/'],['تولد',P+'مراسم-تولد/'],['عروسی',P]];
+for(const a of document.querySelectorAll('main a[href="#end"],section a[href="#end"]')){if(a.matches('.btn,.lnk'))continue;const m=M.find(m=>a.textContent.includes(m[0]));if(m)a.href=m[1]}}
+for(const a of document.querySelectorAll('a[href^="http"]')){a.target='_blank';a.rel='noopener'}
